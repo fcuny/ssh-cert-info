@@ -16,3 +16,7 @@ go install fcuny.net/ssh-cert-info@latest
 ```
 ssh-cert-info
 ```
+
+## License
+
+BSD 3-Clause, see [LICENSE](LICENSE).
